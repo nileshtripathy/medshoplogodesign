@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vaishnavi Medicals - Logo Designs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .logo-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .logo-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .logo-container {
+            width: 100%;
+            height: 250px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+        }
+        
+        .logo-title {
+            font-size: 1.2em;
+            color: #333;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .logo-desc {
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        /* Logo 1 - Medical Cross with Lotus */
+        .logo1 {
+            width: 200px;
+            height: 200px;
+            position: relative;
+        }
+        
+        .cross {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+        }
+        
+        .cross::before,
+        .cross::after {
+            content: '';
+            position: absolute;
+            background: linear-gradient(135deg, #00b894, #00cec9);
+            border-radius: 5px;
+        }
+        
+        .cross::before {
+            width: 25px;
+            height: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .cross::after {
+            width: 80px;
+            height: 25px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        .lotus-petals {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .petal {
+            position: absolute;
+            width: 40px;
+            height: 60px;
+            background: linear-gradient(to top, #fd79a8, #fdcb6e);
+            border-radius: 50% 50% 50% 0;
+            opacity: 0.7;
+        }
+        
+        .petal:nth-child(1) { top: 0; left: 50%; transform: translateX(-50%) rotate(0deg); transform-origin: bottom center; }
+        .petal:nth-child(2) { top: 20px; right: 20px; transform: rotate(45deg); transform-origin: bottom left; }
+        .petal:nth-child(3) { top: 50%; right: 0; transform: translateY(-50%) rotate(90deg); transform-origin: center left; }
+        .petal:nth-child(4) { bottom: 20px; right: 20px; transform: rotate(135deg); transform-origin: top left; }
+        .petal:nth-child(5) { bottom: 0; left: 50%; transform: translateX(-50%) rotate(180deg); transform-origin: top center; }
+        .petal:nth-child(6) { bottom: 20px; left: 20px; transform: rotate(225deg); transform-origin: top right; }
+        .petal:nth-child(7) { top: 50%; left: 0; transform: translateY(-50%) rotate(270deg); transform-origin: center right; }
+        .petal:nth-child(8) { top: 20px; left: 20px; transform: rotate(315deg); transform-origin: bottom right; }
+        
+        .brand-name {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .brand-name .main {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #00b894;
+            letter-spacing: 1px;
+        }
+        
+        .brand-name .sub {
+            font-size: 1em;
+            color: #636e72;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        
+        /* Logo 2 - Pill Capsule Design */
+        .logo2 {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .capsule {
+            width: 120px;
+            height: 60px;
+            border-radius: 30px;
+            display: flex;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        .capsule-half {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            color: white;
+            font-size: 1.5em;
+        }
+        
+        .capsule-left {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        .capsule-right {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+        }
+        
+        /* Logo 3 - Heart with Plus */
+        .logo3 {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .heart-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+        }
+        
+        .heart {
+            width: 100px;
+            height: 90px;
+            position: absolute;
+            top: 10px;
+            left: 10px;
+        }
+        
+        .heart::before,
+        .heart::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 52px;
+            height: 80px;
+            border-radius: 50px 50px 0 0;
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+        }
+        
+        .heart::before {
+            left: 50px;
+            transform: rotate(-45deg);
+            transform-origin: 0 100%;
+        }
+        
+        .heart::after {
+            left: 0;
+            transform: rotate(45deg);
+            transform-origin: 100% 100%;
+        }
+        
+        .heart-plus {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            z-index: 10;
+        }
+        
+        .heart-plus::before,
+        .heart-plus::after {
+            content: '';
+            position: absolute;
+            background: white;
+            border-radius: 3px;
+        }
+        
+        .heart-plus::before {
+            width: 8px;
+            height: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        
+        .heart-plus::after {
+            width: 40px;
+            height: 8px;
+            top: 50%;
+            transform: translateY(-50%);
+        }
+        
+        /* Logo 4 - Modern Minimal */
+        .logo4 {
+            width: 200px;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .circular-logo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            box-shadow: 0 5px 20px rgba(108, 92, 231, 0.4);
+        }
+        
+        .v-letter {
+            font-size: 4em;
+            font-weight: bold;
+            color: white;
+            font-family: 'Georgia', serif;
+        }
+        
+        .plus-icon {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 20px;
+            height: 20px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .plus-icon::before,
+        .plus-icon::after {
+            content: '';
+            position: absolute;
+            background: #6c5ce7;
+        }
+        
+        .plus-icon::before {
+            width: 2px;
+            height: 10px;
+        }
+        
+        .plus-icon::after {
+            width: 10px;
+            height: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Vaishnavi Medicals - Logo Design Options</h1>
+        
+        <div class="logo-grid">
+            <!-- Logo Design 1 -->
+            <div class="logo-card">
+                <div class="logo-container">
+                    <div class="logo1">
+                        <div class="lotus-petals">
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                            <div class="petal"></div>
+                        </div>
+                        <div class="cross"></div>
+                    </div>
+                    <div class="brand-name">
+                        <div class="main">VAISHNAVI</div>
+                        <div class="sub">Medicals</div>
+                    </div>
+                </div>
+                <div class="logo-title">Lotus & Medical Cross</div>
+                <div class="logo-desc">Combines spiritual lotus symbolism with healthcare, representing purity and healing</div>
+            </div>
+            
+            <!-- Logo Design 2 -->
+            <div class="logo-card">
+                <div class="logo-container">
+                    <div class="logo2">
+                        <div class="capsule">
+                            <div class="capsule-half capsule-left">V</div>
+                            <div class="capsule-half capsule-right">M</div>
+                        </div>
+                    </div>
+                    <div class="brand-name">
+                        <div class="main">VAISHNAVI</div>
+                        <div class="sub">Medicals</div>
+                    </div>
+                </div>
+                <div class="logo-title">Capsule Monogram</div>
+                <div class="logo-desc">Modern pill capsule design with your initials - clean and professional</div>
+            </div>
+            
+            <!-- Logo Design 3 -->
+            <div class="logo-card">
+                <div class="logo-container">
+                    <div class="logo3">
+                        <div class="heart-container">
+                            <div class="heart"></div>
+                            <div class="heart-plus"></div>
+                        </div>
+                    </div>
+                    <div class="brand-name">
+                        <div class="main">VAISHNAVI</div>
+                        <div class="sub">Medicals</div>
+                    </div>
+                </div>
+                <div class="logo-title">Healthcare Heart</div>
+                <div class="logo-desc">Heart with medical cross - emphasizes care, compassion, and health</div>
+            </div>
+            
+            <!-- Logo Design 4 -->
+            <div class="logo-card">
+                <div class="logo-container">
+                    <div class="logo4">
+                        <div class="circular-logo">
+                            <div class="v-letter">V</div>
+                            <div class="plus-icon"></div>
+                        </div>
+                    </div>
+                    <div class="brand-name">
+                        <div class="main">VAISHNAVI</div>
+                        <div class="sub">Medicals</div>
+                    </div>
+                </div>
+                <div class="logo-title">Modern Minimal Circle</div>
+                <div class="logo-desc">Elegant circular design with 'V' monogram - contemporary and trustworthy</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
